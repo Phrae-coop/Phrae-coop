@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans Thai", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "IBM Plex Sans Thai", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  :root {
+    --color-navy: #153B66;
+    --color-navy-dark: #102D4D;
+    --color-blue: #087CC1;
+    --color-blue-soft: #E2F3FF;
+    --color-green: #16A085;
+    --color-green-soft: #E5F7EF;
+    --color-amber: #F0A62A;
+    --color-amber-soft: #FFF4D8;
+    --color-purple: #7657D5;
+    --color-bg: #F3F7FB;
+    --color-surface: #FFFFFF;
+    --color-border: #D8E4EF;
+    --color-text: #1F2937;
+    --color-text-muted: #64748B;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
